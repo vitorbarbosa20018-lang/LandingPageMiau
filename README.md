@@ -44,7 +44,7 @@ A Landing Page está organizada em seções claras e bem definidas:
 
 ### Time de Desenvolvimento
 
-Este projeto foi desenvolvido por uma equipe dedicada:
+Este projeto foi desenvolvido pela equipe:
 
 * Mayara Almeida
 * Natalia Paschoa
