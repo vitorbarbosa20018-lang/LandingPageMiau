@@ -1,2 +1,7 @@
 # LandingPageMiau
-é pagina miau quye a sabrina fez la o design miau ruff ruff
+* Mayara Almeida
+* Natalia Paschoa
+* Vitor Damaceno
+* Sabrina Oliveira
+* Vinicius de Oliveira
+* Leticia do Patrocínio
